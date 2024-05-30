@@ -25,3 +25,25 @@ In de bouwfase hebben we taken verdeeld en iedereen heeft aangegeven wat ze graa
 <p>{heroInfo.description}</p>
 </section>
 ```
+
+Voor de overzichtspagina moest ik een nieuw profiel toevoegen in Hygraph voor de zaden, aangezien dit nog niet bestond. Voor de inhoud heb ik ook een testzaden toegevoegd. Daarnaast heb ik een molecule gemaakt die ik twee keer ga gebruiken, zowel voor de zaden als de stekjes, en ik heb de juiste stijlen toegepast volgens het mobile-first principe.
+
+```html
+<script>
+	import { Button } from '$lib/index.js';
+	export let viewPageData;
+</script>
+
+<h2>{viewPageData.titel}</h2>
+
+<section>
+	{#each viewPageData.product as item}
+		<article>
+			<a href=/{item.projectnaam}/{item.slug}>
+				<h3>{item.naam}</h3>
+				<img src={item.fotos[0].url} alt={item.naam} loading="lazy" height="60vh" width="24%" />
+			</a>
+		</article>
+	{/each}
+</section>
+```
