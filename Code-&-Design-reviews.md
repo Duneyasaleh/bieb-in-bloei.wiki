@@ -16,6 +16,6 @@ De titels op de overzichtspagina's zijn inderdaad duidelijk (Was een feedback va
 
 Wat betreft de knoppen: de driehoek lijkt op een afspeelknop. Misschien is het beter om deze weg te laten of kleiner te maken, en overal de knoppen groter te maken.
 
-[Link naar figma(desing voor de feedback)](https://www.figma.com/design/LzqERL2DPlqiWDZx4Qn86d/Bieb-%26-Bloei?node-id=713-82&t=Lyqft1JpVg9rbEvo-0)
-[Link naar figma(design na de feedback)](https://www.figma.com/design/LzqERL2DPlqiWDZx4Qn86d/Bieb-%26-Bloei?node-id=12-1951&t=Lyqft)
+### [Link naar figma(desing voor de feedback)](https://www.figma.com/design/LzqERL2DPlqiWDZx4Qn86d/Bieb-%26-Bloei?node-id=713-82&t=Lyqft1JpVg9rbEvo-0)
+### [Link naar figma(design na de feedback)](https://www.figma.com/design/LzqERL2DPlqiWDZx4Qn86d/Bieb-%26-Bloei?node-id=12-1951&t=Lyqft)
 
