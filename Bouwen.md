@@ -95,3 +95,7 @@ export async function load() {
     return await hygraph.request(query);
 }
 ```
+
+Het lukt me niet om de foto's van de stekjes en zaden op te halen. Het blijkt dat het stekjes-imageveld is ingesteld om meerdere foto's per stekje te uploaden, terwijl dat bij de zaden niet het geval is.
+
+Het systeem verwacht dus een array bij de stekjes, maar niet bij de zaden. Dit maakte het lastig om in de component te weten hoe hiermee om te gaan. @MokhtarAkle heeft me hierbij geholpen en volgens hem moest dit in Hygraph aangepast worden. Nu werkt het wel, en inderdaad, het is nu gelukt.
