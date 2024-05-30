@@ -11,3 +11,5 @@
 ## 6. [ Standups](https://github.com/Duneyasaleh/bieb-in-bloei/wiki/Standups)
 
 ## 7. [Code conventies](https://github.com/Duneyasaleh/bieb-in-bloei/wiki/Code-conventies)
+
+## 8. [Gesprekken opdrachtgever](https://github.com/Duneyasaleh/bieb-in-bloei/wiki/Gesprekken-opdrachtgever)
