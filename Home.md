@@ -6,3 +6,8 @@
 
 ## 4. :mag:[Testen](https://github.com/Duneyasaleh/bieb-in-bloei/wiki/Testen)
 
+## 5. Code & Design reviews
+
+## 6. Standups
+
+## 7. Code conventies
