@@ -5,3 +5,8 @@
 * We coderen op basis van gemaakte code-conventie.
 * We werken in eigen braches.
 * We houden de projectboard individueel bij.
+
+## Team canvas
+
+![image](https://github.com/Duneyasaleh/bieb-in-bloei/assets/54691201/22507562-199a-4a49-b087-0a9f2a5cf1c9)
+
