@@ -47,3 +47,51 @@ Voor de overzichtspagina moest ik een nieuw profiel toevoegen in Hygraph voor de
 	{/each}
 </section>
 ```
+
+zaden.server.js data gql 
+
+```json
+export async function load() {
+    let query = gql`
+		query MyQuery {
+            heroHeaders {
+                heading1
+                description
+                image {
+                  url
+                }
+              }
+              overviewPages {
+                titel
+                product {
+                  ... on Zaden {
+                    id
+                    aanmelddatum
+                    beschrijving
+                    categorie {
+                      naam
+                    }
+                    fotos {
+                      url
+                    }
+                    giftig
+                    naam
+                    landvanherkomst
+                    onderhoud
+                    slug
+                    stage
+                    stekken
+                    projectnaam
+                    temperatuur
+                    voeding
+                    watergeven
+                    zonlicht
+                  }
+                }
+              }
+		}
+	`;
+
+    return await hygraph.request(query);
+}
+```
