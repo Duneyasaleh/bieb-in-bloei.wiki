@@ -7,4 +7,7 @@ Daarnaast besloot ik om een schets te maken van de nieuwe homepage om een duidel
 
 We hebben de oude ontwerpen aangepast volgens de bestaande stijlrichtlijnen. Omdat er geen styleguide beschikbaar was, hebben we de oude ontwerpen als referentie gebruikt, aangezien de opdrachtgever tevreden was met het eindresultaat. Onze focus lag voornamelijk op de homepage, waar we hebben geprobeerd om alle belangrijke informatie beknopt weer te geven, zodat bezoekers direct een goed beeld krijgen zodra ze de website openen.
 
-Tijdens een klantgesprek hebben we de nieuwe ontwerpen aan de opdrachtgever gepresenteerd en ze was tevreden met het resultaat. (Je kunt hier teruglezen hoe het gesprek verliep.)
+Tijdens een klantgesprek hebben we de nieuwe ontwerpen aan de opdrachtgever gepresenteerd en ze was tevreden met het resultaat. [(Je kunt hier teruglezen hoe het gesprek verliep.)](https://github.com/Duneyasaleh/bieb-in-bloei/wiki/Gesprekken-opdrachtgever)
+
+Na een design review hebben we de feedback van het team verwerkt en aanpassingen gemaakt volgens hun suggesties. Deze herziene ontwerpen zijn ook goedgekeurd door de opdrachtgever. [Link naar figma(design na de feedback)](https://www.figma.com/design/LzqERL2DPlqiWDZx4Qn86d/Bieb-%26-Bloei?node-id=12-1951&t=Lyqft) 
+Nu kunnen we door met het coderen van de website, met een duidelijk beeld van de verwachtingen en vereisten.
