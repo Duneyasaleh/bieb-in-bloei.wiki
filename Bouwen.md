@@ -50,7 +50,7 @@ Voor de overzichtspagina moest ik een nieuw profiel toevoegen in Hygraph voor de
 
 zaden.server.js data gql 
 
-```json
+```js
 export async function load() {
     let query = gql`
 		query MyQuery {
