@@ -1,4 +1,4 @@
-**Stand-up Agenda voor Project "Bieb in Bloei"**
+### Stand-Up Verslag: Project "Bieb in Bloei"
 
 ---
 
@@ -12,88 +12,65 @@
 
 ### Stand-ups
 **Frequentie**: Elke maandag, donderdag en vrijdag  
-**Doel van stand-up**:  
-- Statusupdate geven
-- Blokkades bespreken
-- Plannen voor de dag delen
 
----
+#### Inleiding
+Ons project "Bieb in Bloei" is een samenwerking tussen Jalal en mij om een website te ontwikkelen voor Mariska, die zich richt op groene buurtprojecten. Mariska waardeerde het vorige ontwerp van de website, maar zag mogelijkheden voor verbeteringen om het beter af te stemmen op nieuwe projecten. Hieronder volgt een overzicht van onze voortgang en de taken die we hebben uitgevoerd.
 
-### Agenda
+#### 15 April
+- **Start van het project:** We kregen de indeling van de werkzaamheden en besloten samen te werken aan de plant swap. Dit betekende dat we de code moesten refactoren om enkele componenten te hergebruiken in de nieuwe indeling.
+- **Team canvas ingevuld:** Dit hielp ons om duidelijkheid te creëren over onze samenwerking.
 
-**Maandag 15 april**
-- **Statusupdate**: Eerste dag, indeling en samenwerking vastgesteld, code refactoren gestart.
-- **Plannen**: Team canvas invullen.
+#### 18 April
+- **Code refactoren:** We hebben de code herzien en verbeterd.
+- **Briefing met de opdrachtgever:** Gedocumenteerd in mijn wiki.
 
-**Donderdag 18 april**
-- **Statusupdate**: Code refactoren, briefing opdrachtgever gedocumenteerd.
-- **Plannen**: Vervolg refactoring.
+#### 19 April
+- **Projectboard en takenverdeling:** We hebben een projectboard gemaakt en taken verdeeld.
+- **Sitemap en schetsen:** Eerste versies voor de homepage gemaakt.
 
-**Vrijdag 19 april**
-- **Statusupdate**: Projectboard gemaakt, taken verdeeld, sitemap en schetsen homepage.
-- **Plannen**: Voorbereiden voor website design.
+#### 20 April
+- **Website design in Figma:** Mobiel eerst en daarna desktop, kleuren getest en alles volgens de wensen van de opdrachtgever ontworpen.
 
-**Maandag 20 april**
-- **Statusupdate**: Design in Figma, mobiel en desktop, kleurtesten.
-- **Plannen**: Voorbereiden design review.
+#### 21 April
+- **Design review met opdrachtgever:** Kleine aanpassingen gedocumenteerd in mijn wiki.
 
-**Donderdag 21 april**
-- **Statusupdate**: Design review met Mariska, documentatie feedback.
-- **Plannen**: Feedback verwerken.
+#### 22 April
+- **Design review met Cyd en Berat:** Gedetailleerd gedocumenteerd in mijn wiki.
 
-**Vrijdag 22 april**
-- **Statusupdate**: Design review met Cyd en Berat, documentatie.
-- **Plannen**: Feedback verwerken.
+#### 26 April
+- **Repository klonen en forken:** Eerste code geschreven en taken uitgevoerd.
 
-**Maandag 26 april**
-- **Statusupdate**: Repositories clonen, eerste code en taken uitvoeren.
-- **Plannen**: Code implementatie.
+#### 6 Mei
+- **Start herohaders:** Headers voor de website gemaakt (behalve voor de homepage) en content toegevoegd aan de API.
 
-**Vrijdag 6 mei**
-- **Statusupdate**: Herohaders gemaakt, content API connectie.
-- **Plannen**: Content toevoegen aan API.
+#### 13 Mei
+- **Mobile-first ontwikkeling:** Semantisch HTML, alts en lazy loading voor afbeeldingen geïmplementeerd.
 
-**Maandag 13 mei**
-- **Statusupdate**: Mobile first, semantische tags, lazy loading.
-- **Plannen**: Code review voorbereiden.
+#### 16 Mei
+- **Pull-request en review:** Gemaakt en besproken met Jalal. Ivar is bij ons team gekomen om te helpen.
 
-**Donderdag 16 mei**
-- **Statusupdate**: Pull-request gemaakt, review met Jalal, Ivar toegevoegd aan team.
-- **Plannen**: Overzichtspagina starten.
+#### 17 Mei
+- **Overzichtspagina:** Gestart met het maken van de overzichtspagina en componenten in Hygraph, data toegevoegd aan de API.
 
-**Vrijdag 17 mei**
-- **Statusupdate**: Overzichtspagina, componenten in Hygraph, data API.
-- **Plannen**: API data toevoegen.
+#### 23 Mei
+- **Stekjes en zaden overzichtspagina:** Gemaakt en pull-request ingediend.
 
-**Maandag 23 mei**
-- **Statusupdate**: Overzichtspagina stekjes en zaden, pull-request.
-- **Plannen**: Bug oplossen.
+#### 24 Mei
+- **Bugfixing:** Problemen met het ophalen van afbeeldingen van stekjes en zaden opgelost met hulp van klasgenoten.
 
-**Donderdag 24 mei**
-- **Statusupdate**: Bugs opgelost met hulp van klasgenoten.
-- **Plannen**: Voorbereiden detailspagina.
+#### 27 Mei
+- **Details pagina:** Gestart met content toevoegen aan Hygraph.
 
-**Vrijdag 27 mei**
-- **Statusupdate**: Start detailspagina, content toevoegen Hygraph.
-- **Plannen**: Detailspagina coderen.
+#### 30 Mei
+- **Details pagina coderen:** Complexiteit van de [slug] aangepakt.
 
-**Maandag 30 mei**
-- **Statusupdate**: Detailspagina gecodeerd met [slug].
-- **Blokkades**: Complexiteit van [slug].
-- **Plannen**: Detailspagina afronden.
+#### 31 Mei
+- **Afwerking details pagina:** Details pagina afgerond en pull-request ingediend.
 
-**Donderdag 31 mei**
-- **Statusupdate**: Detailspagina afgerond, pull-request.
-- **Plannen**: Code review en afronding project.
+#### Algemene Feedback en Aanpassingen
+- **Vergadering met Mariska:** Besproken voortgang en feedback verwerkt. Oude en nieuwe ontwerpen vergeleken, en ze was zeer tevreden.
+- **Feedback Cyd en Berat:** Kleine aanpassingen zoals headers aantrekkelijker maken, button sizes aanpassen, en achtergrondkleur bij partners-sectie verwijderen.
+- **Sitemap en homepage presentatie:** Mariska en Rosa waren zeer tevreden, Rosa bood aan een logo te ontwerpen.
 
----
-
-### Notities
-- **Communicatie met Mariska**: Regelmatig feedback en debriefing.
-- **Figma Design**: Regelmatige updates en feedback verwerken.
-- **Samenwerking met Cyd en Berat**: Feedback integreren.
-- **Nieuwe toevoeging Ivar**: Integratie in team vanaf 16 mei.
-
-### Extra Informatie
-- **Feedback van Mariska**: Continu verbeteren en afstemmen op nieuwe projecten zoals "Geveltuin".
-- **Documentatie**: Gedetailleerde documentatie in wiki van alle stappen en feedback.
+#### Conclusie
+We hebben goed geluisterd naar de feedback van Mariska en onze teamgenoten, en we hebben de nodige aanpassingen gedaan om het project verder te verbeteren. Ons team werkt gestructureerd en efficiënt samen, en we zijn goed op weg om een geweldige website te lanceren.
