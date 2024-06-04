@@ -1,37 +1,99 @@
-kan je mijn stand-up agenda maken : ik werk samen met Jalal aan project bieb in bloei we hebben afgesproken om elke maandag, donderdag en vrijdag te werken aan de samen werk project . en afesproken om elke dag van de dagen een stand-up te doen. 
-15 april : we hebben eerste dag de indeling gekregen dat ik samen met jalal gaan we samenwerken aan de plant swap die wordt anders en moesten nu werken aan de code refactoren zodat kunnen we paar van de compenten gebuiken in de nieuwe indeling, en we hebben ook Team canvas ingevuld om duidelijkheid te creeren aan ons samenwerken
+**Stand-up Agenda voor Project "Bieb in Bloei"**
 
-18 april : we gingen verder aan code refactoren tot het tijd van de briefing van de opdrachtgever ik heb alles wat we hebben gesproken in mijn wiki gedocumenteerd 
+---
 
-19 april : begonnen we aan het maken van de porjectboard en op een goeie manier en taken verdelen sitemap gemaakt en paar schetsen gemaakt voor de homepage. 
+### Algemeen
+**Projectnaam**: Bieb in Bloei  
+**Teamleden**: Jalal, Ivar (vanaf 16 mei) en ik  
+**Opdrachtgever**: Mariska  
+**Doel**: Ontwikkelen van een website voor groene buurtprojecten  
 
-20 april: design van de website in figma gemaakt mobiel first en desktop, kleuren getest en alles volgens de wensen van de opdrachtgever ontworpen
+---
 
-21 april: design review met opdrachtgever ze had wat kleine puntjes aan te passen en dat heb ik ook gedocumenteerd in mijn wiki.
+### Stand-ups
+**Frequentie**: Elke maandag, donderdag en vrijdag  
+**Doel van stand-up**:  
+- Statusupdate geven
+- Blokkades bespreken
+- Plannen voor de dag delen
 
-22 april: design reviewen met CYd en berat en dat ik heb ook beter gedocumenteerd in mijn wiki
+---
 
-26 april : eerste de Resposterie clonen en forken en eerste code maken en taken uitvoeren 
+### Agenda
 
-6 mei : ben ik begonnen aan de herohaders en dat is het maken van de headers die wij hebben gedesign overal komt het behalve de homepagina, en content toevoegen aan de API en conect maken met elkaar
+**Maandag 15 april**
+- **Statusupdate**: Eerste dag, indeling en samenwerking vastgesteld, code refactoren gestart.
+- **Plannen**: Team canvas invullen.
 
-13 mei : de mobile first en semantisch en alts en lazy loading gebruikt bij de images.
+**Donderdag 18 april**
+- **Statusupdate**: Code refactoren, briefing opdrachtgever gedocumenteerd.
+- **Plannen**: Vervolg refactoring.
 
-16 mei : pull-request gemaakt en gerviewed met jalal, en vandaag kwam Ivar ons groep joinge en helpen en dat hebben we echt nodig.
+**Vrijdag 19 april**
+- **Statusupdate**: Projectboard gemaakt, taken verdeeld, sitemap en schetsen homepage.
+- **Plannen**: Voorbereiden voor website design.
 
-17 mei : en ik heb gekeuzen om te werken aan de overzicht pagina, en component maken ik hygraph en alle data toevoegen aan de API
+**Maandag 20 april**
+- **Statusupdate**: Design in Figma, mobiel en desktop, kleurtesten.
+- **Plannen**: Voorbereiden design review.
 
-23 mei : overzicht pagina gemaakt voor de stekjes en zaden pagina + pull-request
+**Donderdag 21 april**
+- **Statusupdate**: Design review met Mariska, documentatie feedback.
+- **Plannen**: Feedback verwerken.
 
-24 mei : bugs oplossen ik kon geen iamges van stekjes en zaden uit halen van de API en klasgenoten heeft mij geholpen en het is wel gelukt.
+**Vrijdag 22 april**
+- **Statusupdate**: Design review met Cyd en Berat, documentatie.
+- **Plannen**: Feedback verwerken.
 
-27 mei : werken aan de details pagina begon aan de content toevoegen aan de hygraph.
+**Maandag 26 april**
+- **Statusupdate**: Repositories clonen, eerste code en taken uitvoeren.
+- **Plannen**: Code implementatie.
 
-30 mei : details pagina gecodeerd met [slug] en dat was wel complex   
+**Vrijdag 6 mei**
+- **Statusupdate**: Herohaders gemaakt, content API connectie.
+- **Plannen**: Content toevoegen aan API.
 
-31 mei : af maken van de details pagina en pull-request maken.
+**Maandag 13 mei**
+- **Statusupdate**: Mobile first, semantische tags, lazy loading.
+- **Plannen**: Code review voorbereiden.
 
+**Donderdag 16 mei**
+- **Statusupdate**: Pull-request gemaakt, review met Jalal, Ivar toegevoegd aan team.
+- **Plannen**: Overzichtspagina starten.
 
- 
+**Vrijdag 17 mei**
+- **Statusupdate**: Overzichtspagina, componenten in Hygraph, data API.
+- **Plannen**: API data toevoegen.
 
-  
+**Maandag 23 mei**
+- **Statusupdate**: Overzichtspagina stekjes en zaden, pull-request.
+- **Plannen**: Bug oplossen.
+
+**Donderdag 24 mei**
+- **Statusupdate**: Bugs opgelost met hulp van klasgenoten.
+- **Plannen**: Voorbereiden detailspagina.
+
+**Vrijdag 27 mei**
+- **Statusupdate**: Start detailspagina, content toevoegen Hygraph.
+- **Plannen**: Detailspagina coderen.
+
+**Maandag 30 mei**
+- **Statusupdate**: Detailspagina gecodeerd met [slug].
+- **Blokkades**: Complexiteit van [slug].
+- **Plannen**: Detailspagina afronden.
+
+**Donderdag 31 mei**
+- **Statusupdate**: Detailspagina afgerond, pull-request.
+- **Plannen**: Code review en afronding project.
+
+---
+
+### Notities
+- **Communicatie met Mariska**: Regelmatig feedback en debriefing.
+- **Figma Design**: Regelmatige updates en feedback verwerken.
+- **Samenwerking met Cyd en Berat**: Feedback integreren.
+- **Nieuwe toevoeging Ivar**: Integratie in team vanaf 16 mei.
+
+### Extra Informatie
+- **Feedback van Mariska**: Continu verbeteren en afstemmen op nieuwe projecten zoals "Geveltuin".
+- **Documentatie**: Gedetailleerde documentatie in wiki van alle stappen en feedback.
