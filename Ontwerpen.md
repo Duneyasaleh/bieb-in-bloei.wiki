@@ -11,3 +11,10 @@ Tijdens een klantgesprek hebben we de nieuwe ontwerpen aan de opdrachtgever gepr
 
 Na een design review hebben we de feedback van het team verwerkt en aanpassingen gemaakt volgens hun suggesties. Deze herziene ontwerpen zijn ook goedgekeurd door de opdrachtgever. [Link naar figma(design na de feedback)](https://www.figma.com/design/LzqERL2DPlqiWDZx4Qn86d/Bieb-%26-Bloei?node-id=12-1951&t=Lyqft) 
 Nu kunnen we door met het coderen van de website, met een duidelijk beeld van de verwachtingen en vereisten.
+
+
+## schetesen :
+Ik heb mijn team laten weten dat ik graag zowel de overzichtspagina als de detailpagina wilde maken, maar ik was me niet bewust van de complexiteit hiervan. In het begin wist ik niet precies hoe ik moest beginnen, dus besloot ik mijn ideeën eerst op papier te schetsen. Door dit te doen, kon ik een duidelijk plan vormen. Als het bouwen moeilijk zou worden, zou ik altijd een stap terug kunnen nemen en mijn team eenvoudig kunnen uitleggen wat ik heb gedaan. Op deze manier kunnen we samen efficiënter werken en eventuele problemen sneller oplossen.
+
+![image](https://github.com/Duneyasaleh/bieb-in-bloei/assets/54691201/9194d4b1-99f2-48bf-9863-8e57543b53e8)
+
