@@ -21,6 +21,9 @@ Op 15 mei hadden we nog een vergadering met Mariska om de voortgang van het ontw
 ### [Link naar figma(desing voor de feedback)](https://www.figma.com/design/LzqERL2DPlqiWDZx4Qn86d/Bieb-%26-Bloei?node-id=713-82&t=Lyqft1JpVg9rbEvo-0)
 ### [Link naar figma(design na de feedback)](https://www.figma.com/design/LzqERL2DPlqiWDZx4Qn86d/Bieb-%26-Bloei?node-id=12-1951&t=Lyqft)
 
+## Feedback van opdrachtgever 
+
+[Feedback FDND 6-6-2024.docx](https://github.com/user-attachments/files/15749453/Feedback.FDND.6-6-2024.docx)
 
 
 
