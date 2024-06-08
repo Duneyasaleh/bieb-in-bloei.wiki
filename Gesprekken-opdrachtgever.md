@@ -25,19 +25,26 @@ Op 15 mei hadden we nog een vergadering met Mariska om de voortgang van het ontw
 Feedbackformulier FDND x Buurtcampus Oost
 Bieb in Bloei 6-6-2024
 
-Studenten: 
-Duneya Saleh
-Jalal Toufik
-Ivar Schuyt
+**Studenten: **
 
-Praktijkbegeleider en opdrachtgever:
+* **Duneya Saleh**
+* **Jalal Toufik**
+* **Ivar Schuyt**
+
+## Praktijkbegeleider en opdrachtgever:
+
 Mariska Gunsing – Buurtcampus Oost
+
 Feedback op 4.3.1:
-Ik maak Jalal en Duneya al bijna twee jaar mee als FDND studenten en heb het geluk gehad hen van dichtbij te volgen in hun groei naar professionals. Ivar is kort geleden in het project gestapt, dus ik kan iets minder zeggen over zijn ontwikkeling tijdens het project. De keer dat hij mee was in een feedback moment kwam hij zeer gedreven op mij over, en hij werkt hard aan zijn deel van het project. De studenten hebben vanaf moment een leven in de stekjeskast geblazen, en zodra duidelijk was dat de stekjeskast een broer en zusje kregen: de geveltuin en de zadenbibliotheek, gingen zij meteen aan de slag met het overkoepelende project ‘Bieb in Bloei’. Ik hoefde slechts een keer uit te leggen wat het idee is, en ze bouwden de voormalige PlantSwap website meteen om in de Bieb in Bloei website. Ze kennen mij en het project ondertussen goed, komen langs om de projecten in de OBA te zien en zorgen dat mijn feedback goed wordt verwerkt. 
+
+Ik maak Jalal en Duneya al bijna twee jaar mee als FDND studenten en heb het geluk gehad hen van dichtbij te volgen in hun groei naar professionals. Ivar is kort geleden in het project gestapt, dus ik kan iets minder zeggen over zijn ontwikkeling tijdens het project. De keer dat hij mee was in een feedback moment kwam hij zeer gedreven op mij over, en hij werkt hard aan zijn deel van het project. De studenten hebben vanaf moment een leven in de stekjeskast geblazen, en zodra duidelijk was dat de stekjeskast een broer en zusje kregen: de geveltuin en de zadenbibliotheek, gingen zij meteen aan de slag met het overkoepelende project ‘Bieb in Bloei’. Ik hoefde slechts een keer uit te leggen wat het idee is, en ze bouwden de voormalige PlantSwap website meteen om in de Bieb in Bloei website. Ze kennen mij en het project ondertussen goed, komen langs om de projecten in de OBA te zien en zorgen dat mijn feedback goed wordt verwerkt.
+ 
 Feedback op 4.3.2:
+
 Aan ideeën en creativiteit is er geen gebrek bij deze studenten. Ik heb ze vanaf het eerste moment veel vrijheid gegeven naar eigen inzicht aan de website te werken, wat best lastig is als eerstejaars. Toch gaven zij altijd aan het juist fijn te vinden dat ze vrijheid kregen om zelf te ontwerpen – met natuurlijk de kleurkaders van Buurtcampus (die ze na goedkeuren van mij gedeeltelijk los gelaten hebben). De Bieb in Bloei website is hierdoor een complete, overzichtelijke, speelse en aantrekkelijke website geworden. Ik kan zien dat ze veel geleerd hebben op het gebied van design, toegankelijkheid en indeling. Ieder feedback moment was ik weer verrast om te zien wat voor geweldige dingen ze nu weer ingebouwd hadden.
 
 Feedback op eindproduct (in Figma):
+
 De sitemap is functioneel en overzichtelijk. Het logo dat oud groepsgenoot Rosa heeft gemaakt is precies wat ik in gedachten had voor dit project, geweldig hoe de studenten deze hebben geïntegreerd in de website. Ik had als opdrachtgever nog niet genoeg beeld voor ze. Ze hebben geweldige foto’s gekozen die de website tot leven brengen en als inspiratie dienen voor als we onze eigen foto’s gaan gebruiken in de toekomst. De kleurkeuze is warm, speels en natuurlijk, precies wat het project moet uitstralen aangezien het voor meer sociale cohesie tussen buurtbewoners moet zorgen. De belangrijkste dingen zijn meteen te vinden op de homepage. Het ‘waarom’ van het project heeft een duidelijke plek. De agenda header is nog een beetje pixelig, maar die kunnen we zelf vervangen. Erg fijn dat er een duidelijke plek is om onze partners in de buurt uit te lichten. De contact pagina is simpel en compleet, en ik ben blij dat het grootste deel terug te vinden is in de  footer. Ik kan niet wachten om de website volgend jaar uit te werken met een student die content gaat schrijven, en hem online te slingeren. 
 
 [Feedback FDND 6-6-2024.docx](https://github.com/user-attachments/files/15749453/Feedback.FDND.6-6-2024.docx)
